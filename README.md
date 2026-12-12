@@ -5,7 +5,7 @@
   
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Limdim1604&label=Profile%20views&color=0e75b6&style=flat" alt="Limdim1604" /> </p>
 
-- 🌱 I’m currently learning **Machine Learning & Deep Learning**
+- 🌱 I’m currently exploring **Machine Learning, Deep Learning, AI Research, and Production AI Systems**
 
 - 📫 How to reach me **23520127@gm.uit.edu.vn**
 
